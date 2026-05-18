@@ -39,11 +39,12 @@ Software Development student and UI/UX Designer focused on building modern, user
 
 ## GitHub Statistics
 
-![NionX GitHub stats](https://github-readme-stats.vercel.app/api?username=nionx01&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&cache_seconds=1800)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nionx01&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nionx01&layout=compact&theme=tokyonight&langs_count=6&cache_seconds=1800)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=nionx01&theme=tokyonight&hide_border=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nionx01&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nionx01&theme=tokyonight&utcOffset=1)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nionx01&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nionx01&theme=tokyonight)
 
 ---
 
