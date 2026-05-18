@@ -31,9 +31,9 @@ Software Development student and UI/UX Designer focused on building modern, user
 
 ## Featured Project
 
-[![Featured Project](https://github-readme-stats.vercel.app/api/pin/?username=nionx01&repo=REPO_NAME_HERE&theme=tokyonight&hide_border=true&cache_seconds=1800)](https://github.com/nionx01/REPO_NAME_HERE)
+[![Loom](https://cdn.modrinth.com/data/cached_images/e1a66fb3a0815e56272108348d4250de04966e96.gif)](https://modrinth.com/plugin/loom-hub)
 
-*One-line description of the project here.*
+*Install and configure every plugin from one web panel.*
 
 ---
 
