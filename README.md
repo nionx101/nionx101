@@ -1,7 +1,7 @@
 # NionX
 
 🇭🇺 🇸🇪 🇬🇧
-♡ Chinatsu & Taiki
+♡ Chinatsu & Taiki </br>
 ‎
 ⌁ Software Development
 ♛ Entrepreneur
