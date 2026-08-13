@@ -1,8 +1,14 @@
 # NionX
 
-**Software Development Student | UI/UX Designer**
-
-Building modern tools with clean code and considered design.
+🇭🇺 🇸🇪 🇬🇧
+♡ Chinatsu & Taiki
+‎
+⌁ Software Development
+♛ Entrepreneur
+✦ Building my future
+✝︎ Luke 10:27
+‎
+With God, anything is possible 🙏🏻
 
 ---
 
