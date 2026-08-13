@@ -1,12 +1,12 @@
 # NionX
 
-🇭🇺 🇸🇪 🇬🇧
+🇭🇺 🇸🇪 🇬🇧 </br>
 ♡ Chinatsu & Taiki </br>
 ‎
-⌁ Software Development
-♛ Entrepreneur
-✦ Building my future
-✝︎ Luke 10:27
+⌁ Software Development </br>
+♛ Entrepreneur </br>
+✦ Building my future </br>
+✝︎ Luke 10:27 </br>
 ‎
 With God, anything is possible 🙏🏻
 
