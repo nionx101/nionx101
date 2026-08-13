@@ -2,12 +2,12 @@
 
 🇭🇺 🇸🇪 🇬🇧 </br>
 ♡ Chinatsu & Taiki </br>
-‎
+‎</br>
 ⌁ Software Development </br>
 ♛ Entrepreneur </br>
 ✦ Building my future </br>
 ✝︎ Luke 10:27 </br>
-‎
+‎</br>
 With God, anything is possible 🙏🏻
 
 ---
